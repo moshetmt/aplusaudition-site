@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T12:00:00Z",
+  "title": "Design System: A+ Audition",
+  "extensions": {
+    "colorMeta": {
+      "or-enseigne": { "role": "primary", "displayName": "Or d'enseigne", "canonical": "#d8b676", "tonalRamp": ["#1e1811", "#3b2f1c", "#4a3a1e", "#7a5c24", "#c49e58", "#d8b676", "#dcc48e", "#e8d9b6", "#f4ecd9", "#fbf8f1"] },
+      "or-sur-blanc": { "role": "primary", "displayName": "Or sur blanc", "canonical": "#7a5c24", "tonalRamp": ["#1e1811", "#3b2f1c", "#4a3a1e", "#7a5c24", "#c49e58", "#d8b676", "#dcc48e", "#e8d9b6", "#f4ecd9", "#fbf8f1"] },
+      "or-survol": { "role": "secondary", "displayName": "Or au survol", "canonical": "#c49e58", "tonalRamp": ["#1e1811", "#3b2f1c", "#4a3a1e", "#7a5c24", "#c49e58", "#d8b676", "#dcc48e", "#e8d9b6", "#f4ecd9", "#fbf8f1"] },
+      "blanc": { "role": "neutral", "displayName": "Blanc", "canonical": "#ffffff", "tonalRamp": ["#1e1811", "#3b2f1c", "#4a3a1e", "#7a5c24", "#c49e58", "#d8b676", "#dcc48e", "#e8d9b6", "#f4ecd9", "#fbf8f1", "#ffffff"] },
+      "ecru": { "role": "neutral", "displayName": "Écru", "canonical": "#fbf8f1", "tonalRamp": ["#1e1811", "#3b2f1c", "#4a3a1e", "#7a5c24", "#c49e58", "#d8b676", "#dcc48e", "#e8d9b6", "#f4ecd9", "#fbf8f1"] },
+      "sable-clair": { "role": "neutral", "displayName": "Sable clair", "canonical": "#f4ecd9", "tonalRamp": ["#1e1811", "#3b2f1c", "#4a3a1e", "#7a5c24", "#c49e58", "#d8b676", "#dcc48e", "#e8d9b6", "#f4ecd9", "#fbf8f1"] },
+      "filet-sable": { "role": "neutral", "displayName": "Filet sable", "canonical": "#e8d9b6", "tonalRamp": ["#1e1811", "#3b2f1c", "#4a3a1e", "#7a5c24", "#c49e58", "#d8b676", "#dcc48e", "#e8d9b6", "#f4ecd9", "#fbf8f1"] },
+      "sable-doux": { "role": "neutral", "displayName": "Sable doux", "canonical": "#dcc48e", "tonalRamp": ["#1e1811", "#3b2f1c", "#4a3a1e", "#7a5c24", "#c49e58", "#d8b676", "#dcc48e", "#e8d9b6", "#f4ecd9", "#fbf8f1"] },
+      "brun-texte": { "role": "neutral", "displayName": "Brun de texte", "canonical": "#4a3a1e", "tonalRamp": ["#1e1811", "#3b2f1c", "#4a3a1e", "#7a5c24", "#c49e58", "#d8b676", "#dcc48e", "#e8d9b6", "#f4ecd9", "#fbf8f1"] },
+      "brun-sable": { "role": "neutral", "displayName": "Brun-sable", "canonical": "#3b2f1c", "tonalRamp": ["#1e1811", "#3b2f1c", "#4a3a1e", "#7a5c24", "#c49e58", "#d8b676", "#dcc48e", "#e8d9b6", "#f4ecd9", "#fbf8f1"] },
+      "encre": { "role": "neutral", "displayName": "Encre", "canonical": "#1e1811", "tonalRamp": ["#1e1811", "#3b2f1c", "#4a3a1e", "#7a5c24", "#c49e58", "#d8b676", "#dcc48e", "#e8d9b6", "#f4ecd9", "#fbf8f1"] },
+      "voile-leger": { "role": "overlay", "displayName": "Voile léger (42 %)", "canonical": "rgba(30, 24, 17, 0.42)", "tonalRamp": [] },
+      "voile-fort": { "role": "overlay", "displayName": "Voile fort (64 %)", "canonical": "rgba(30, 24, 17, 0.64)", "tonalRamp": [] },
+      "voile-page": { "role": "overlay", "displayName": "Voile de page (76 %)", "canonical": "rgba(30, 24, 17, 0.76)", "tonalRamp": [] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "« A+ Audition » dans le H1 de l'accueil. 48 px sur mobile, jusqu'à 64 px dès 768 px." },
+      "page-title": { "displayName": "Titre de page", "purpose": "H1 des pages intérieures, 38 px sur mobile, jusqu'à 50 px sur ordinateur." },
+      "headline": { "displayName": "Titre de section", "purpose": "H2 de section, 36 px sur mobile, 46 px dès 768 px." },
+      "title": { "displayName": "Titre court", "purpose": "H3 et noms de portes, 22 px puis 24 px." },
+      "lead": { "displayName": "Introduction", "purpose": "Phrase d'introduction sous un titre, brun de texte." },
+      "body": { "displayName": "Texte courant", "purpose": "Base du body, 18 px, 1.5." },
+      "button": { "displayName": "Bouton", "purpose": "Boutons et liens d'action, 18 px en 600." },
+      "nav": { "displayName": "Navigation", "purpose": "Menu principal de l'en-tête, 17 px." },
+      "label": { "displayName": "Étiquette", "purpose": "Étiquettes de section et de définition, 13 px en majuscules espacées." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "survol-couleur", "value": "transition-colors, 150ms, cubic-bezier(0.4, 0, 0.2, 1)", "purpose": "Changement de fond des boutons au survol." },
+      { "name": "filet-menu", "value": "transform 200ms, scaleX 0 vers 1, origine à gauche", "purpose": "Filet or sous un lien du menu au survol et sur la page courante." },
+      { "name": "fleche-porte", "value": "transform 200ms, translateX(4px)", "purpose": "Flèche d'une porte de l'accueil au survol." },
+      { "name": "panneau-mobile", "value": "200ms ease-in-out", "purpose": "Ouverture du panneau de menu mobile." }
+    ],
+    "breakpoints": [
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "xl", "value": "1280px" },
+      { "name": "2xl", "value": "1536px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Bouton or (rendez-vous)",
+      "kind": "button",
+      "refersTo": "button-or",
+      "description": "Bouton principal, un par écran, fond or d'enseigne, texte encre.",
+      "html": "<a href=\"#\" class=\"ds-btn-or\">Rendez-vous sur Doctolib</a>",
+      "css": ".ds-btn-or { display: inline-flex; align-items: center; justify-content: center; gap: 10px; height: 54px; padding: 0 32px; border-radius: 9999px; background: var(--color-sable-400, #d8b676); color: var(--color-sable-950, #1e1811); font-family: var(--font-sans, 'Source Sans 3', system-ui, sans-serif); font-size: 18px; font-weight: 600; text-decoration: none; white-space: nowrap; transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1); } .ds-btn-or:hover { background: var(--color-sable-500, #c49e58); } .ds-btn-or:focus-visible { outline: 2px solid var(--color-sable-700, #7a5c24); outline-offset: 3px; }"
+    },
+    {
+      "name": "Bouton blanc",
+      "kind": "button",
+      "refersTo": "button-blanc",
+      "description": "Variante blanche du bouton de rendez-vous, sur photo voilée ou sur fond sombre.",
+      "html": "<div class=\"ds-sur-sombre\"><a href=\"#\" class=\"ds-btn-blanc\">Rendez-vous sur Doctolib</a></div>",
+      "css": ".ds-sur-sombre { background: var(--color-sable-950, #1e1811); padding: 24px; } .ds-btn-blanc { display: inline-flex; align-items: center; justify-content: center; gap: 10px; height: 54px; padding: 0 32px; border-radius: 9999px; background: #ffffff; color: var(--color-sable-950, #1e1811); font-family: var(--font-sans, 'Source Sans 3', system-ui, sans-serif); font-size: 18px; font-weight: 600; text-decoration: none; white-space: nowrap; transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1); } .ds-btn-blanc:hover { background: var(--color-sable-50, #fbf8f1); } .ds-btn-blanc:focus-visible { outline: 2px solid var(--color-sable-300, #dcc48e); outline-offset: 3px; }"
+    },
+    {
+      "name": "Lien d'action",
+      "kind": "custom",
+      "refersTo": "link-action",
+      "description": "Lien secondaire souligné en or, zone de 48 px de haut.",
+      "html": "<a href=\"#\" class=\"ds-lien-action\">Demander un devis gratuit</a>",
+      "css": ".ds-lien-action { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; font-family: var(--font-sans, 'Source Sans 3', system-ui, sans-serif); font-size: 18px; font-weight: 600; color: var(--color-sable-950, #1e1811); text-decoration: underline; text-decoration-color: var(--color-sable-400, #d8b676); text-decoration-thickness: 2px; text-underline-offset: 6px; } .ds-lien-action:hover { text-decoration-color: var(--color-sable-700, #7a5c24); } .ds-lien-action:focus-visible { outline: 2px solid var(--color-sable-700, #7a5c24); outline-offset: 3px; }"
+    },
+    {
+      "name": "Lien du menu",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Entrée du menu principal, filet or qui se déploie au survol et sur la page courante.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\" class=\"ds-nav-lien\">Nos offres</a><a href=\"#\" class=\"ds-nav-lien\" aria-current=\"page\">Le centre</a><a href=\"#\" class=\"ds-nav-lien\">Contact</a></nav>",
+      "css": ".ds-nav { display: flex; gap: 28px; padding: 8px 0; background: #ffffff; } .ds-nav-lien { position: relative; display: inline-block; padding: 12px 0; font-family: var(--font-sans, 'Source Sans 3', system-ui, sans-serif); font-size: 17px; color: var(--color-sable-800, #4a3a1e); text-decoration: none; } .ds-nav-lien::after { content: ''; position: absolute; left: 0; right: 0; bottom: 4px; height: 1px; background: var(--color-sable-400, #d8b676); transform: scaleX(0); transform-origin: left; transition: transform 200ms; } .ds-nav-lien:hover, .ds-nav-lien[aria-current] { color: var(--color-sable-950, #1e1811); } .ds-nav-lien:hover::after, .ds-nav-lien[aria-current]::after { transform: scaleX(1); } .ds-nav-lien:focus-visible { outline: 2px solid var(--color-sable-700, #7a5c24); outline-offset: 2px; }"
+    },
+    {
+      "name": "Question de FAQ",
+      "kind": "custom",
+      "refersTo": "body",
+      "description": "Entrée d'accordéon entre deux filets sable, question en 600, réponse en 400.",
+      "html": "<div class=\"ds-faq\"><button class=\"ds-faq-q\" type=\"button\">Le bilan auditif est-il vraiment gratuit ?</button><p class=\"ds-faq-r\">Réponse de l'entrée ouverte, en 18 px, brun de texte.</p></div>",
+      "css": ".ds-faq { border-top: 1px solid var(--color-sable-200, #e8d9b6); border-bottom: 1px solid var(--color-sable-200, #e8d9b6); background: #ffffff; } .ds-faq-q { display: block; width: 100%; padding: 20px 0; border: 0; background: transparent; text-align: left; font-family: var(--font-sans, 'Source Sans 3', system-ui, sans-serif); font-size: 21px; font-weight: 600; color: var(--color-sable-950, #1e1811); cursor: pointer; } .ds-faq-q:focus-visible { outline: 2px solid var(--color-sable-700, #7a5c24); outline-offset: 2px; } .ds-faq-r { margin: 0; padding: 0 0 24px; font-family: var(--font-sans, 'Source Sans 3', system-ui, sans-serif); font-size: 18px; line-height: 1.625; color: var(--color-sable-800, #4a3a1e); }"
+    },
+    {
+      "name": "Repère en chiffre",
+      "kind": "custom",
+      "refersTo": "body",
+      "description": "Bande de repères : chiffre en 600, légende en brun doré, filet sable à gauche dès 768 px.",
+      "html": "<div class=\"ds-repere\"><span class=\"ds-repere-valeur\">30 jours</span><span class=\"ds-repere-label\">d'essai avant toute décision</span></div>",
+      "css": ".ds-repere { display: flex; flex-direction: column; gap: 8px; padding: 24px 32px; background: #ffffff; border-left: 1px solid var(--color-sable-200, #e8d9b6); font-family: var(--font-sans, 'Source Sans 3', system-ui, sans-serif); } .ds-repere-valeur { font-size: 34px; font-weight: 600; line-height: 1; letter-spacing: -0.02em; color: var(--color-sable-950, #1e1811); } .ds-repere-label { font-size: 16px; line-height: 1.35; color: var(--color-sable-700, #7a5c24); }"
+    },
+    {
+      "name": "Horaires du pied de page",
+      "kind": "custom",
+      "refersTo": "footer",
+      "description": "Tableau d'horaires sur la zone sombre, filets blancs à 10 %.",
+      "html": "<div class=\"ds-pied\"><table class=\"ds-horaires\"><tbody><tr><th scope=\"row\">Lundi à jeudi</th><td>9h30 à 18h30</td></tr><tr><th scope=\"row\">Vendredi</th><td>9h à 14h</td></tr><tr><th scope=\"row\">Samedi et dimanche</th><td>Fermé</td></tr></tbody></table></div>",
+      "css": ".ds-pied { background: var(--color-sable-950, #1e1811); color: #ffffff; padding: 32px; font-family: var(--font-sans, 'Source Sans 3', system-ui, sans-serif); } .ds-horaires { width: 100%; max-width: 400px; border-collapse: collapse; font-size: 18px; } .ds-horaires tr { border-bottom: 1px solid rgba(255, 255, 255, 0.1); } .ds-horaires tr:last-child { border-bottom: 0; } .ds-horaires th { padding: 10px 16px 10px 0; text-align: left; font-weight: 600; color: #ffffff; } .ds-horaires td { padding: 10px 0; text-align: right; color: var(--color-sable-200, #e8d9b6); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Premium épuré, en sable et en blanc (mot du client, 09/09)",
+    "overview": "Une échelle sable du blanc pur à l'encre brun-noir, dérivée de l'enseigne. Le blanc porte toute la page, l'or d'enseigne (#d8b676) n'apparaît que par touches, une seule police (Source Sans 3) sert du titre à la mention légale. Le public est senior et le métier réglementé : 18 px minimum, contraste AAA visé sur le texte courant, zones tactiles de 48 px, aucune promesse de résultat médical.",
+    "keyCharacteristics": [
+      "Fond blanc partout sauf deux aplats clairs (écru, sable clair) et une zone sombre unique en bas de page.",
+      "Or rare : un bouton or par écran, le « + » du nom, les filets, les icônes en trait.",
+      "Zéro dégradé, zéro ombre, zéro effet lumineux.",
+      "Boutons en pilule de 54 px, lien d'action souligné en or.",
+      "Une police, trois graisses (400, 600, 700)."
+    ],
+    "rules": [
+      { "name": "La règle du blanc", "body": "Le blanc porte tout. Les aplats écru et sable clair rythment les sections, ils ne remplacent jamais le blanc comme fond de lecture.", "section": "colors" },
+      { "name": "La règle de l'or rare", "body": "L'or (#d8b676) se compte : un bouton par écran, un mot (le « + »), les filets. Un texte courant n'est jamais en or.", "section": "colors" },
+      { "name": "La règle du « + »", "body": "Le « + » du nom vaut #d8b676 sur photo ou sur fond sombre, #7a5c24 sur blanc.", "section": "colors" },
+      { "name": "La règle de la zone sombre unique", "body": "Une seule zone sombre par page : le contact et le pied de page fusionnés, en encre #1e1811.", "section": "colors" },
+      { "name": "La règle de la police unique", "body": "Source Sans 3 partout. Aucune serif, aucune seconde famille, jamais Instrument Serif.", "section": "typography" },
+      { "name": "La règle du plat", "body": "Zéro ombre, zéro dégradé, zéro effet lumineux (halo, text-shadow, lueur). Un voile sur photo est un aplat uni.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do garder le blanc comme fond de lecture et l'encre #1e1811 pour les titres ; le texte courant est en #4a3a1e.",
+      "Do compter l'or : un bouton or par écran, un mot, les filets (ETAT.md, v5 du 09/09).",
+      "Do poser le « + » en #d8b676 sur photo ou sur fond sombre, en #7a5c24 sur blanc.",
+      "Do viser 18 px minimum en corps de texte, un contraste AAA sur le texte courant et 48 px de zone tactile (décision du 02/08).",
+      "Do rendre chaque lien visible comme cliquable sans le toucher : soulignement, flèche ou forme de bouton au repos.",
+      "Do donner au logo toute la place du bandeau : bandeau de 76 px, logo de 50 px, ratio minimal 0,6.",
+      "Do garder une place fixe au logo d'un gabarit à l'autre.",
+      "Do cadrer les photos en CSS seulement et les montrer entières, 4:5 pour les portes.",
+      "Do garder la couleur d'origine du « G » de Google : c'est une marque.",
+      "Do réserver, le jour où un bandeau de cookies existe, la hauteur du bandeau pour qu'il ne recouvre ni le titre ni le bouton du premier écran au téléphone."
+    ],
+    "donts": [
+      "Don't utiliser Instrument Serif, ni une serif italique « élégante » par réflexe.",
+      "Don't mettre de glow, de halo ni de text-shadow lumineux sur un texte ou un encart.",
+      "Don't ajouter de dégradé, d'ombre, de carte flottante ni de surlignage marqueur.",
+      "Don't ouvrir une deuxième zone sombre : une seule par page, le contact et le pied de page.",
+      "Don't introduire une seconde police ni une couleur hors de l'échelle sable, ni un marine ou une teinte copiée d'un site tiers.",
+      "Don't poser de pastille ni de chip (texte court dans une capsule) comme élément de mise en page. Les boutons en pilule sont la seule capsule.",
+      "Don't ajouter de tiret ni de trait décoratif nouveau avant ou après un mot.",
+      "Don't mettre le « + » en #d8b676 sur fond blanc (1,93:1).",
+      "Don't inventer ni générer une photo, ni recadrer un fichier sans ordre : cadrage CSS seulement.",
+      "Don't rendre l'icône WhatsApp verte, si un jour elle apparaît : elle prend la couleur du texte du bouton.",
+      "Don't utiliser de carrousel ni de parallaxe.",
+      "Don't écrire de promesse de résultat médical ni afficher un prix : métier réglementé, offre 100 % santé en information neutre."
+    ]
+  }
+}

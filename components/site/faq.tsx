@@ -47,7 +47,7 @@ export function Faq() {
           {questions.map((x, i) => (
             <AccordionItem key={x.q} value={`q${i}`} className="border-b border-sable-200">
               <AccordionTrigger className="py-5 text-left text-[19px] font-semibold text-sable-950 hover:no-underline md:text-[21px]">{x.q}</AccordionTrigger>
-              <AccordionContent className="pb-6 text-[17px] leading-relaxed text-sable-800 md:text-[18px]">{x.r}</AccordionContent>
+              <AccordionContent className="pb-6 text-[18px] leading-relaxed text-sable-800">{x.r}</AccordionContent>
             </AccordionItem>
           ))}
         </Accordion>

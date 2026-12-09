@@ -43,10 +43,10 @@ export function Gammes() {
             >
               <p className="text-[13px] font-semibold uppercase tracking-[0.2em] text-sable-700">{g.classe}</p>
               <h3 className="mt-3 text-[32px] font-semibold leading-none tracking-[-0.02em] text-sable-950 md:text-[36px]">{g.nom}</h3>
-              <p className="mt-3 text-[17px] text-sable-800 md:text-[18px]">{g.resume}</p>
+              <p className="mt-3 text-[18px] text-sable-800">{g.resume}</p>
               <ul className="mt-6 flex flex-col gap-3">
                 {g.points.map((p) => (
-                  <li key={p} className="flex items-start gap-3 text-[17px] leading-snug text-sable-800">
+                  <li key={p} className="flex items-start gap-3 text-[18px] leading-snug text-sable-800">
                     <Check className="mt-0.5 size-[18px] shrink-0 text-sable-700" strokeWidth={2} aria-hidden="true" />
                     {p}
                   </li>

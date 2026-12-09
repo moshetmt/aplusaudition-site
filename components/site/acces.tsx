@@ -33,7 +33,7 @@ export function Acces() {
             <div className="grid gap-1 py-5 md:grid-cols-[140px_1fr] md:gap-6">
               <dt className="text-[13px] font-semibold uppercase tracking-[0.2em] text-sable-700 md:pt-1.5">Horaires</dt>
               <dd className="m-0">
-                <table className="w-full max-w-[380px] border-collapse text-[17px] md:text-[18px]">
+                <table className="w-full max-w-[380px] border-collapse text-[18px]">
                   <tbody>
                     {site.horairesTable.map((h) => (
                       <tr key={h.jours}>

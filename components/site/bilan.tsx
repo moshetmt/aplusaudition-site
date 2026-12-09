@@ -27,7 +27,7 @@ export function Bilan() {
           </p>
           <ul className="mt-10 flex flex-col divide-y divide-sable-200 border-y border-sable-200 md:mt-12">
             {signes.map((s) => (
-              <li key={s} className="flex items-start gap-3.5 py-4 text-[17px] leading-snug text-sable-800 md:text-[18px]">
+              <li key={s} className="flex items-start gap-3.5 py-4 text-[18px] leading-snug text-sable-800">
                 <Check className="mt-0.5 size-5 shrink-0 text-sable-700" strokeWidth={2} aria-hidden="true" />
                 {s}
               </li>

@@ -14,7 +14,7 @@ export function Footer({ contact = true }: { contact?: boolean }) {
             <Kicker sombre>Nous trouver</Kicker>
             <h2 className={`${h2} text-white`}>Boulevard Alexandre III, à deux pas de la Croisette</h2>
             <p className="mt-6 text-[18px] text-sable-200 md:text-[20px]">{site.adresse}</p>
-            <table className="mt-6 w-full max-w-[400px] border-collapse text-[17px] md:text-[18px]">
+            <table className="mt-6 w-full max-w-[400px] border-collapse text-[18px]">
               <tbody>
                 {site.horairesTable.map((h) => (
                   <tr key={h.jours} className="border-b border-white/10 last:border-0">

@@ -17,7 +17,7 @@ export function Parcours() {
             <li key={e.titre} className="border-t border-sable-200 pt-6">
               <p className="text-[13px] font-semibold tracking-[0.2em] text-sable-700" aria-hidden="true">0{i + 1}</p>
               <h3 className={`${h3} mt-4`}>{e.titre}</h3>
-              <p className="mt-3 text-[17px] leading-relaxed text-sable-800 md:text-[18px]">{e.texte}</p>
+              <p className="mt-3 text-[18px] leading-relaxed text-sable-800">{e.texte}</p>
             </li>
           ))}
         </ol>

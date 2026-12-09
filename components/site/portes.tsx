@@ -55,7 +55,7 @@ export function Portes() {
                   {p.titre}
                   <ArrowRight className={`${fleche} hidden md:block`} strokeWidth={1.75} aria-hidden="true" />
                 </h2>
-                <p className="text-[17px] leading-snug text-sable-800 md:hidden">{p.court}</p>
+                <p className="text-[18px] leading-snug text-sable-800 md:hidden">{p.court}</p>
                 <p className="hidden text-[18px] leading-relaxed text-sable-800 md:block">{p.texte}</p>
               </div>
               <ArrowRight className={`${fleche} md:hidden`} strokeWidth={1.75} aria-hidden="true" />

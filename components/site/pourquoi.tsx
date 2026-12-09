@@ -28,7 +28,7 @@ export function Pourquoi() {
           {raisons.map((r) => (
             <div key={r.titre} className="border-t border-sable-200 py-6 md:border-0 md:py-0">
               <dt className={`${h3} mb-2`}>{r.titre}</dt>
-              <dd className="text-[17px] leading-snug text-sable-800 md:text-[18px] md:leading-relaxed">{r.texte}</dd>
+              <dd className="text-[18px] leading-snug text-sable-800 md:leading-relaxed">{r.texte}</dd>
             </div>
           ))}
         </dl>

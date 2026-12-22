@@ -11,11 +11,11 @@ const sourceSans = Source_Sans_3({
 });
 
 const description =
-  "A+ Audition, audioprothésiste indépendant à Cannes, quartier Alexandre III : bilan auditif gratuit, essai 30 jours, appareils 100 % santé sans reste à charge.";
+  "A+ Audition, audioprothésiste indépendant à Cannes, boulevard Alexandre III : bilan auditif gratuit, essai 30 jours, appareils 100 % santé sans reste à charge.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://aplusaudition.fr"),
-  title: "A+ Audition, audioprothésiste à Cannes",
+  title: "Audioprothésiste à Cannes : bilan gratuit | A+ Audition",
   description,
   alternates: { canonical: "/" },
   openGraph: {
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     locale: "fr_FR",
     url: "/",
     siteName: "A+ Audition",
-    title: "A+ Audition, audioprothésiste à Cannes",
+    title: "Audioprothésiste à Cannes : bilan gratuit | A+ Audition",
     description,
   },
 };

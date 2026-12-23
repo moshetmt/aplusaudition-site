@@ -25,7 +25,7 @@ export function PageEntete({
   return (
     <section className="relative flex h-[62svh] max-h-[560px] min-h-[420px] flex-col justify-end overflow-hidden border-b border-sable-200 bg-sable-950 text-white md:grid md:h-auto md:max-h-none md:min-h-[440px] md:grid-cols-2 md:bg-white md:text-sable-950">
       <div className="absolute inset-0 md:relative md:order-2">
-        <Image src={photo} alt={alt} fill priority sizes="(min-width: 768px) 50vw, 100vw" className={`object-cover ${position}`} />
+        <Image src={photo} alt={alt} fill priority sizes="(min-width: 768px) max(50vw, 800px), 900px" className={`object-cover ${position}`} />
         <div className={`${voile} absolute inset-0 md:hidden`} aria-hidden="true" />
       </div>
 

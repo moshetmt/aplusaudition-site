@@ -18,7 +18,7 @@ export function Hero() {
           alt=""
           fill
           priority
-          sizes="(min-width: 768px) 50vw, 100vw"
+          sizes="(min-width: 768px) max(50vw, 520px), 125vw"
           className="scale-[1.2] object-cover object-[35%_50%] origin-[12%_100%] md:scale-100 md:object-[50%_45%] md:origin-center 2xl:object-[50%_30%]"
         />
         <div className="hero-voile-fort absolute inset-0 md:hidden" aria-hidden="true" />

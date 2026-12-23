@@ -76,7 +76,7 @@ export function Acces() {
           alt="La devanture d'A+ Audition, boulevard Alexandre III à Cannes"
           width={1360}
           height={842}
-          sizes="(min-width: 960px) 560px, 100vw"
+          sizes="(min-width: 960px) 1132px, (min-width: 768px) 200vw, 122vw"
           className={`${photo} aspect-[4/3] object-[50%_20%] md:aspect-[4/5]`}
         />
       </div>

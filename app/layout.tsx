@@ -31,7 +31,11 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": ["LocalBusiness", "MedicalBusiness"],
+  "@id": "https://aplusaudition.fr/#organization",
   name: "A+ Audition",
+  logo: "https://aplusaudition.fr/images/logo-marque.png",
+  sameAs: [site.doctolib, "https://www.google.com/maps?cid=8709599842845514317"],
+  areaServed: { "@type": "City", name: "Cannes" },
   description,
   url: "https://aplusaudition.fr/",
   telephone: "+33422328231",

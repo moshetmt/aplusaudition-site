@@ -55,6 +55,7 @@ export function Footer({ contact = true }: { contact?: boolean }) {
             <li><Link href="/bilan-auditif-cannes/" className="inline-flex min-h-11 items-center hover:text-white">Bilan auditif gratuit</Link></li>
             <li><Link href="/mentions-legales/" className="inline-flex min-h-11 items-center hover:text-white">Mentions légales</Link></li>
             <li><Link href="/confidentialite/" className="inline-flex min-h-11 items-center hover:text-white">Confidentialité</Link></li>
+            <li><Link href="/plan-du-site/" className="inline-flex min-h-11 items-center hover:text-white">Plan du site</Link></li>
           </ul>
           <div className="text-[15px] text-sable-300">
             <p>© {new Date().getFullYear()} {site.nom}</p>

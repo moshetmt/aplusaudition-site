@@ -7,7 +7,7 @@ import { cont, h2, lienClair, Kicker, BtnDoctolib } from "@/components/site/ui";
 /* L'unique zone sombre du site : le contact et le pied de page, fusionnes (09/09). */
 export function Footer({ contact = true }: { contact?: boolean }) {
   return (
-    <footer className="bg-sable-950 text-white">
+    <footer className="bg-sable-950 text-white [--focus:#fff]">
       {contact && (
         <section id="contact" aria-label="Nous trouver" className={`${cont} grid gap-12 py-20 md:grid-cols-[7fr_5fr] md:gap-16 md:py-32`}>
           <div>

@@ -30,7 +30,7 @@ const portes = [
   },
 ];
 
-const fleche = "size-5 shrink-0 text-sable-400 transition-transform duration-200 group-hover:translate-x-1";
+const fleche = "size-5 shrink-0 text-sable-400 transition-transform duration-200 group-hover:translate-x-1 group-active:translate-x-1";
 
 /* Trois portes vers les pages interieures (v7, 09/09).
    Mobile : trois lignes, vignette carree a gauche, phrase courte, fleche en bout de ligne.
@@ -41,7 +41,7 @@ export function Portes() {
       <ul className={`${cont} md:grid md:grid-cols-3 md:gap-10`}>
         {portes.map((p) => (
           <li key={p.href} className="border-t border-sable-200 first:border-t-0 md:border-0">
-            <Link href={p.href} className="group grid grid-cols-[92px_1fr_auto] items-center gap-5 py-6 md:block md:py-0">
+            <Link href={p.href} className="group grid grid-cols-[92px_1fr_auto] items-center gap-5 py-6 transition-colors active:bg-sable-50 md:block md:py-0 md:active:bg-transparent">
               <Image
                 src={p.photo}
                 alt={p.alt}

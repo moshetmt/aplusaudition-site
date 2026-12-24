@@ -10,7 +10,7 @@ export function Hero() {
   return (
     <section
       id="haut"
-      className="relative flex h-[calc(100svh-72px)] max-h-[820px] min-h-[560px] flex-col justify-end overflow-hidden bg-sable-950 text-white md:grid md:h-[calc(100vh-88px)] md:max-h-[760px] md:min-h-[600px] md:grid-cols-2 md:bg-white md:text-sable-950"
+      className="relative flex h-[calc(100svh-72px)] max-h-[820px] min-h-[560px] flex-col justify-end overflow-hidden bg-sable-950 text-white [--focus:#fff] md:[--focus:var(--color-sable-950)] md:grid md:h-[calc(100vh-88px)] md:max-h-[760px] md:min-h-[600px] md:grid-cols-2 md:bg-white md:text-sable-950"
     >
       <div className="absolute inset-0 md:relative md:order-2">
         <Image
@@ -51,7 +51,7 @@ export function Hero() {
         <div className="mt-8 flex flex-col items-center gap-5 md:mt-10 md:flex-row md:flex-wrap md:items-center md:gap-x-8 md:gap-y-5">
           <a
             href={site.doctolib}
-            className="inline-flex h-[54px] w-full max-w-[360px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-white px-9 text-[18px] font-semibold text-sable-950 transition-colors hover:bg-sable-50 md:w-auto md:bg-sable-400 md:hover:bg-sable-500"
+            className="inline-flex h-[54px] w-full max-w-[360px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-white px-9 text-[18px] font-semibold text-sable-950 transition-colors hover:bg-sable-50 active:bg-sable-100 md:w-auto md:bg-sable-400 md:hover:bg-sable-500 md:active:bg-sable-300"
           >
             Rendez-vous sur
             <Doctolib className="h-[17px]" />

@@ -101,3 +101,10 @@
 .hero-voile-page {
   background: rgba(30, 24, 17, 0.76);
 }
+
+/* Focus clavier (24/12) : contour plein de 3 px, encre sur le blanc ; --focus passe au blanc dans les zones
+   sombres (pied de page, bannieres photo du telephone). Aucune ombre, aucun halo. */
+:focus-visible {
+  outline: 3px solid var(--focus, var(--color-sable-950));
+  outline-offset: 3px;
+}

@@ -58,15 +58,15 @@ export function Header() {
             <SheetTrigger aria-label="Ouvrir le menu" className="-mr-3 grid size-12 place-items-center text-sable-950">
               <Menu className="size-7" strokeWidth={1.5} aria-hidden="true" />
             </SheetTrigger>
-            <SheetContent side="right" className="w-full bg-white p-0 sm:max-w-none">
-              <div className="flex h-full flex-col px-6 pb-8 pt-20">
+            <SheetContent side="right" className="bg-white p-0">
+              <div className="flex min-h-full flex-col px-6 pb-8 pt-20">
                 <SheetTitle className="sr-only">Menu</SheetTitle>
                 <nav aria-label="Menu mobile" className="flex flex-col">
                   {site.nav.map((item) => (
                     <SheetClose
                       key={item.href}
                       render={<Link href={item.href} />}
-                      className="border-b border-sable-200 py-5 text-[26px] font-semibold tracking-[-0.01em] text-sable-950"
+                      className="border-b border-sable-200 py-5 text-[26px] font-semibold tracking-[-0.01em] text-sable-950 transition-colors active:bg-sable-50"
                     >
                       {item.label}
                     </SheetClose>

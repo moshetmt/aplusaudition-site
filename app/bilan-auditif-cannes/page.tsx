@@ -3,6 +3,7 @@ import { Header } from "@/components/site/header";
 import { Footer } from "@/components/site/footer";
 import { PageEntete } from "@/components/site/page-entete";
 import { Bilan } from "@/components/site/bilan";
+import { PremierRdv } from "@/components/site/premier-rdv";
 import { Parcours } from "@/components/site/parcours";
 import { Sante } from "@/components/site/sante";
 
@@ -27,6 +28,7 @@ export default function BilanAuditifCannes() {
           voile="hero-voile-page"
         />
         <Bilan />
+        <PremierRdv />
         <Parcours />
         <Sante />
       </main>

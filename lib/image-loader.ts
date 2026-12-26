@@ -4,6 +4,7 @@ const LARGEURS: Record<string, number> = {
   "bureau.webp": 765,
   "cabine.webp": 765,
   "comptoir.webp": 765,
+  "consultation-2.webp": 765,
   "consultation.webp": 765,
   "devanture.webp": 1360,
   "gabriel.jpg": 846,
